@@ -1,0 +1,40 @@
+/* FOOTER */
+.footer-section {
+  background: #0D47A1;
+  color: #ECEFF1;
+  padding: 40px 0;
+}
+
+.footer-section h5 {
+  color: white;
+}
+
+.footer-section {
+  background-color: #111;
+  color: #ccc;
+  padding: 40px 0;
+}
+
+.footer-section h5 {
+  color: #fff;
+}
+
+.footer-section p {
+  margin: 6px 0;
+}
+
+.footer-section hr {
+  border-color: #444;
+}
+
+.footer-link {
+  display: block;          /* 👈 THIS is the key line */
+  color: #ccc;
+  text-decoration: none;
+  margin: 6px 0;
+}
+
+.footer-link:hover {
+  color: #fff;
+  text-decoration: underline;
+}

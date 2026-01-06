@@ -1,0 +1,218 @@
+/* Import a modern, readable font */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+.about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 75vh;
+  background-image: url("../images/image9.png");
+  background-size: cover;
+  background-position: center 20%;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0 6%;
+  font-family: "Inter", sans-serif;
+  color: #ffffff;
+}
+
+.about-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.75));
+}
+
+.about-content {
+  position: relative;
+  max-width: 650px;
+  z-index: 1;
+}
+
+.about-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+}
+
+.about-content p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 28px;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.pledge-btn {
+  padding: 14px 36px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 999px;
+  border: 0;
+  background: linear-gradient(135deg, #2bbbad, #14b8a6);
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  letter-spacing: 0.02em;
+}
+
+.pledge-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.05);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* Section container */
+.about-sections {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  font-family: "Inter", sans-serif;
+}
+
+/* Individual section styling - REDUCED SIZE */
+.about-section {
+  padding: 60px 6%;           /* Reduced from 100px */
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 3rem;                  /* Reduced from 4rem */
+}
+
+.about-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.section-content {
+  flex: 1;
+  padding: 0 1.5rem;          /* Reduced from 2rem */
+}
+
+.section-image {
+  flex: 1;
+  height: 320px;              /* Reduced from 400px */
+  border-radius: 20px;        /* Slightly smaller radius */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.12);  /* Slightly lighter shadow */
+  transition: transform 0.4s ease;
+}
+
+.about-section:hover .section-image {
+  transform: scale(1.02);
+}
+
+.section-title {
+  font-size: 2.2rem;          /* Reduced from 2.5rem */
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 1.2rem;      /* Reduced from 1.5rem */
+  line-height: 1.2;
+}
+
+.section-text {
+  font-size: 1rem;            /* Reduced from 1.1rem */
+  line-height: 1.7;           /* Slightly tighter */
+  color: #64748b;
+  margin-bottom: 1.5rem;      /* Reduced from 2rem */
+}
+
+.section-text p {
+  margin-bottom: 0.8rem;      /* Reduced from 1rem */
+}
+
+.section-icon {
+  width: 60px;                /* Reduced from 70px */
+  height: 60px;
+  border-radius: 16px;        /* Reduced from 20px */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;          /* Reduced from 1.8rem */
+  font-weight: 700;
+  margin-bottom: 1.5rem;      /* Reduced from 2rem */
+  color: #ffffff;
+}
+
+/* Specific section colors */
+.mission .section-icon {
+  background: linear-gradient(135deg, #2bbbad, #14b8a6);
+}
+
+.vision .section-icon {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.system .section-icon {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about-section {
+    flex-direction: column !important;
+    gap: 2.5rem;              /* Reduced from 3rem */
+    padding: 50px 6%;         /* Reduced from 80px */
+  }
+
+  .section-image {
+    width: 100%;
+    height: 260px;            /* Reduced from 300px */
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 0 8%;
+    min-height: 80vh;
+    justify-content: center;
+  }
+
+  .about-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .about-section {
+    padding: 40px 8%;         /* Reduced from 60px */
+    gap: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;        /* Reduced from 2rem */
+  }
+
+  .section-image {
+    height: 220px;            /* Reduced from 250px */
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero {
+    padding: 0 10%;
+    min-height: 85vh;
+  }
+
+  .about-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .pledge-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;        /* Reduced from 1.7rem */
+  }
+
+  .section-text {
+    font-size: 0.95rem;
+  }
+
+  .section-image {
+    height: 200px;            /* Reduced from 250px */
+  }
+}

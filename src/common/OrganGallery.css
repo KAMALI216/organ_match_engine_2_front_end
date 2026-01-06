@@ -1,0 +1,32 @@
+.organ-card {
+  width: 100%;
+  max-width: 180px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.organ-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+/* Fixed-size image container */
+.organ-img-wrapper {
+  height: 140px;
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+/* Image stays proportional */
+.organ-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* use 'cover' if you want cropped look */
+  padding: 10px;
+}
